@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Party | Snake</title>
+    <meta name="description" content="Play Snake in Pixel Party." />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <canvas class="pixel-sky" data-pixel-sky aria-hidden="true"></canvas>
+      <div class="crt" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <div class="container nav">
+          <a class="brand" href="index.html" aria-label="Pixel Party home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-copy">
+              <span class="eyebrow">Arcade Hub</span>
+              <span>Pixel Party</span>
+            </span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            data-nav-toggle
+          >
+            Menu
+          </button>
+          <nav aria-label="Primary navigation">
+            <ul class="nav-links" data-nav-menu>
+              <li><a href="index.html" data-nav-link>Home</a></li>
+              <li><a href="games.html" data-nav-link>Games</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container snake-page-layout">
+            <div class="reveal snake-page-intro">
+              <div class="section-label">
+                <span class="dot"></span>
+                <span>Snake</span>
+              </div>
+              <h1>Neon snake with a clean grid bite.</h1>
+              <p class="lede">
+                Arrow keys or WASD to steer. Hit a wall or your tail and the run ends.
+              </p>
+              <div class="button-row">
+                <button class="button" type="button" data-snake-restart>Restart</button>
+                <a class="button-secondary" href="games.html">Back to games</a>
+              </div>
+              <div class="page-meta">
+                <article class="meta-card">
+                  <strong data-snake-score>0 apples</strong>
+                  <span>Score</span>
+                </article>
+                <article class="meta-card">
+                  <strong data-snake-status>Waiting</strong>
+                  <span>Status</span>
+                </article>
+              </div>
+            </div>
+
+            <article class="arcade-card reveal">
+              <div class="arcade-card-header">
+                <div class="icon-badge">SNK</div>
+                <div>
+                  <h3>Snake</h3>
+                  <p>Eat red. Stay alive.</p>
+                </div>
+              </div>
+              <div class="arcade-stage">
+                <canvas
+                  class="snake-canvas"
+                  width="520"
+                  height="520"
+                  aria-label="Snake game board"
+                  data-snake-canvas
+                ></canvas>
+                <div class="stage-overlay" data-snake-overlay>
+                  <p data-snake-overlay-text>Press an arrow key or WASD to begin.</p>
+                  <button class="button" type="button" data-snake-start>Start</button>
+                </div>
+              </div>
+              <div class="arcade-legend">
+                <span><strong>Snake</strong> green</span>
+                <span><strong>Apple</strong> red</span>
+                <span><strong>Goal</strong> grow</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-row">
+          <span class="footer-copy">Pixel Party</span>
+          <span class="footer-copy">Snake cabinet</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
+
